@@ -1,3 +1,20 @@
+// ==================== MOBILE MENU ====================
+const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+const navLinks = document.querySelector('.nav-links');
+
+if (mobileMenuBtn) {
+  mobileMenuBtn.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+  });
+}
+
+// Close mobile menu when clicking a link
+document.querySelectorAll('.nav-links a').forEach(link => {
+  link.addEventListener('click', () => {
+    navLinks.classList.remove('active');
+  });
+});
+
 // ==================== BOOKINGS STORAGE ====================
 let bookings = JSON.parse(localStorage.getItem('glowSalonBookings')) || [];
 
@@ -286,7 +303,7 @@ window.addEventListener('click', (e) => {
 
 // ==================== ACTIVE NAVIGATION HIGHLIGHT ====================
 const sections = document.querySelectorAll('section');
-const navLinks = document.querySelectorAll('.nav-links a');
+const navLinkItems = document.querySelectorAll('.nav-links a');
 
 window.addEventListener('scroll', () => {
   let current = '';
@@ -300,7 +317,7 @@ window.addEventListener('scroll', () => {
     }
   });
   
-  navLinks.forEach(link => {
+  navLinkItems.forEach(link => {
     link.classList.remove('active');
     const href = link.getAttribute('href');
     if (href === `#${current}`) {

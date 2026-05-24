@@ -13,7 +13,7 @@
   <nav class="navbar">
     <div class="nav-container">
       <div class="logo">
-        <i class="fas fa-spa"></i> Glow Beauty Salon
+        <i class="fas fa-spa"></i> GlowBeautySalon
       </div>
       <div class="nav-links">
         <a href="#" class="active">Home</a>
@@ -23,6 +23,9 @@
         <a href="#" id="consultationNavBtn" class="consult-btn"><i class="fas fa-video"></i> Consult</a>
         <a href="#" id="adminPanelBtn" class="admin-btn"><i class="fas fa-user-shield"></i> Admin</a>
         <a href="#" id="openModalBtn" class="book-btn"><i class="fas fa-calendar-alt"></i> Book Now</a>
+      </div>
+      <div class="mobile-menu-btn" id="mobileMenuBtn">
+        <i class="fas fa-bars"></i>
       </div>
     </div>
   </nav>
@@ -104,107 +107,85 @@
       </div>
     </section>
 
-    <!-- About + Salon Interior Relaxation Section (Side by Side) -->
+    <!-- About + Relaxation Side by Side Section -->
+    <!-- LEFT: Salon Interior Relaxation | RIGHT: Where elegance meets natural beauty -->
     <section id="about" class="section about-relaxation-section">
       <div class="container">
-        <div class="about-relaxation-grid">
-          <!-- LEFT SIDE: Salon Interior Relaxation -->
-          <div class="relaxation-left">
-            <div class="relaxation-header">
-              <i class="fas fa-spa"></i>
-              <h2>Salon Interior Relaxation</h2>
-            </div>
-            <p class="relaxation-intro">Step into serenity — here's what you can experience during your visit:</p>
-            
-            <div class="relaxation-activities-list">
-              <div class="relax-activity">
-                <i class="fas fa-mug-hot"></i>
-                <div>
-                  <h4>Sip Herbal Tea</h4>
-                  <p>Complimentary organic herbal teas and infused water upon arrival.</p>
+        <div class="two-column-grid">
+          <!-- LEFT COLUMN - Salon Interior Relaxation -->
+          <div class="relaxation-column">
+            <div class="relaxation-card">
+              <h3><i class="fas fa-spa"></i> Salon Interior Relaxation</h3>
+              <p class="relaxation-intro">Step into serenity — here's what you can experience at Glow:</p>
+              <div class="relaxation-items">
+                <div class="relax-item">
+                  <i class="fas fa-mug-hot"></i>
+                  <div>
+                    <h4>Sip Herbal Tea</h4>
+                    <p>Complimentary organic teas & infused water upon arrival</p>
+                  </div>
+                </div>
+                <div class="relax-item">
+                  <i class="fas fa-headphones"></i>
+                  <div>
+                    <h4>Calming Music</h4>
+                    <p>Soft instrumentals & nature sounds for peaceful ambiance</p>
+                  </div>
+                </div>
+                <div class="relax-item">
+                  <i class="fas fa-couch"></i>
+                  <div>
+                    <h4>Plush Seating</h4>
+                    <p>Velvet lounge chairs to sink into while waiting</p>
+                  </div>
+                </div>
+                <div class="relax-item">
+                  <i class="fas fa-wind"></i>
+                  <div>
+                    <h4>Aromatherapy</h4>
+                    <p>Essential oil diffusers with lavender & eucalyptus</p>
+                  </div>
+                </div>
+                <div class="relax-item">
+                  <i class="fas fa-book"></i>
+                  <div>
+                    <h4>Relaxation Library</h4>
+                    <p>Beauty magazines & mindfulness books</p>
+                  </div>
+                </div>
+                <div class="relax-item">
+                  <i class="fas fa-hot-tub"></i>
+                  <div>
+                    <h4>Warm Towel Service</h4>
+                    <p>Heated, scented towels before/after treatments</p>
+                  </div>
+                </div>
+                <div class="relax-item">
+                  <i class="fas fa-smile"></i>
+                  <div>
+                    <h4>Guided Breathing</h4>
+                    <p>2-minute relaxation before facials & massages</p>
+                  </div>
+                </div>
+                <div class="relax-item">
+                  <i class="fas fa-mobile-alt"></i>
+                  <div>
+                    <h4>Digital Detox</h4>
+                    <p>Phone lockers provided for screen-free time</p>
+                  </div>
                 </div>
               </div>
-              <div class="relax-activity">
-                <i class="fas fa-headphones"></i>
-                <div>
-                  <h4>Calming Music</h4>
-                  <p>Soft instrumental and nature sounds create a peaceful audio backdrop.</p>
-                </div>
-              </div>
-              <div class="relax-activity">
-                <i class="fas fa-couch"></i>
-                <div>
-                  <h4>Plush Seating</h4>
-                  <p>Sink into velvet lounge chairs while waiting for your treatment.</p>
-                </div>
-              </div>
-              <div class="relax-activity">
-                <i class="fas fa-wind"></i>
-                <div>
-                  <h4>Aromatherapy</h4>
-                  <p>Essential oil diffusers with lavender, eucalyptus, and sandalwood.</p>
-                </div>
-              </div>
-              <div class="relax-activity">
-                <i class="fas fa-book"></i>
-                <div>
-                  <h4>Relaxation Library</h4>
-                  <p>Browse beauty magazines or mindfulness books during your service.</p>
-                </div>
-              </div>
-              <div class="relax-activity">
-                <i class="fas fa-hot-tub"></i>
-                <div>
-                  <h4>Warm Towel Service</h4>
-                  <p>Heated, scented towels offered before and after each treatment.</p>
-                </div>
-              </div>
-              <div class="relax-activity">
-                <i class="fas fa-smile"></i>
-                <div>
-                  <h4>Guided Breathing</h4>
-                  <p>Optional 2-minute guided relaxation before facials and massages.</p>
-                </div>
-              </div>
-              <div class="relax-activity">
-                <i class="fas fa-mobile-alt"></i>
-                <div>
-                  <h4>Digital Detox</h4>
-                  <p>Phone lockers available for a screen-free experience.</p>
-                </div>
-              </div>
-            </div>
-
-            <div class="relaxation-journey-mini">
-              <h4><i class="fas fa-clock"></i> Your 5-Step Relaxation Journey</h4>
-              <div class="journey-steps-mini">
-                <span>1. Warm Welcome</span>
-                <span>→</span>
-                <span>2. Comfortable Robe</span>
-                <span>→</span>
-                <span>3. Personalized Service</span>
-                <span>→</span>
-                <span>4. Deep Relaxation</span>
-                <span>→</span>
-                <span>5. Gentle Awakening</span>
-              </div>
-            </div>
-
-            <div class="amenities-mini">
-              <h4><i class="fas fa-gift"></i> Complimentary Amenities</h4>
-              <div class="amenities-tags">
-                <span>Herbal Tea Bar</span>
-                <span>Warm Towels</span>
-                <span>Plush Robes</span>
-                <span>Essential Oils</span>
-                <span>Phone Lockers</span>
-                <span>Charging Stations</span>
+              <div class="relaxation-tags">
+                <span><i class="fas fa-check-circle"></i> Herbal Tea Bar</span>
+                <span><i class="fas fa-check-circle"></i> Plush Robes</span>
+                <span><i class="fas fa-check-circle"></i> Soft Blankets</span>
+                <span><i class="fas fa-check-circle"></i> Charging Stations</span>
               </div>
             </div>
           </div>
 
-          <!-- RIGHT SIDE: About Content -->
-          <div class="about-right">
+          <!-- RIGHT COLUMN - About Content (Where elegance meets natural beauty) -->
+          <div class="about-column">
             <div class="about-card">
               <h3>Where elegance meets <br>natural beauty</h3>
               <p>Founded in 2020, Glow Beauty Salon blends modern techniques with holistic rituals. Our award-winning team uses clean, cruelty-free products to enhance your unique radiance. We believe self-care is the ultimate glow-up.</p>
@@ -215,8 +196,9 @@
               </div>
               <button class="btn-primary" id="aboutBookBtn">Discover packages <i class="fas fa-arrow-right"></i></button>
             </div>
+            <!-- Image below the about text -->
             <div class="about-image">
-              <img src="https://thf.bing.com/th/id/OIP.svfwoskD6IEWGi-Hy6Mm-wHaEK?w=295&h=180&c=7&r=0&o=7&cb=thfc1falcon&dpr=1.3&pid=1.7&rm=3" alt="Salon interior">
+                <img src="data:image/webp;base64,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"alt="Salon interior">
             </div>
           </div>
         </div>
